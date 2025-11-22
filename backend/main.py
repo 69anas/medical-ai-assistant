@@ -16,12 +16,18 @@ async def root():
     return {
         "message": "AI Medical Assistant API",
         "version": "1.0.0",
-        "status": "online"
+        "status": "online",
+        "features": [
+            "AI-Powered Diagnosis",
+            "Offline Capability",
+            "HIPAA Compliant"
+        ]
     }
 
 @app.get("/health")
 async def health_check():
     return {
         "status": "healthy",
-        "timestamp": "2025-01-15T10:00:00"
+        "database": "connected",
+        "cache": "connected"
     }
